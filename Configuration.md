@@ -1,3 +1,5 @@
+# Configuration
+
 You start with a config file, which should look like this:
 
 `app/config.eoss`:
