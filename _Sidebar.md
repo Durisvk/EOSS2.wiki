@@ -1,0 +1,1 @@
+**We are looking for contributors**, come and join us, write me an email on durisvk2@gmail.com or post something on a http://eoss.wz.sk .
