@@ -52,6 +52,15 @@ class indexEOSS extends EOSS
 
 And we're done. That's it.
 
+We could also do **inline** event binding like this:
+
+```html
+<div id="lblCopy"></div>
+<input type="text" data-event="Event: 'onkeypress', Action: 'rewrite'">
+```
+
+And so we don't need to specify the `id`.
+
 Available events(some will be added over time):
 
 ```json
