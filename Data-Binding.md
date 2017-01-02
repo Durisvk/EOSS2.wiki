@@ -260,6 +260,22 @@ Notice you can use `data-key` attribute to get the value from the data of collec
 
 **If you want to bind two or more elements to the one and the same collection just assign them an id attribute.**
 
+Now if we want to include some type of logic inside the template we could use an external template file like this:
+
+`app/view/indexView.latte.php`
+```html
+<ul data-binding="ItemSourcePath: 'collection', ItemTemplateFilePath: 'itemTemplate.blade.php'">
+</ul>
+```
+
+`ItemTemplateFilePath` takes the path relative to the `layout_dir` your views directory. And now the `itemTemplate.blade.php` looks like this:
+
+`app/view/itemTemplate.blade.php`
+```html
+<li>Person <b>{{ $name }}</b> is  <span>{{ $age }}</span> years old. @if ($age > 18) can Drive @endif <a href="" data-id="{{ $id }}" data-event="Event: 'onclick', Action: 'deleteThePerson'">X</a></li>
+```
+This is much more usable way of items templating. **You should use any of the available templating engines for templating the items in separate file.**
+
 And this is the **Collection Item Source Binding**. We now get our list of persons on the page.
 
 
